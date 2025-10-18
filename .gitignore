@@ -10,3 +10,5 @@ wheels/
 .venv
 
 screenshots/
+Data/
+key_reference.png
