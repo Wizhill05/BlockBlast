@@ -12,3 +12,5 @@ wheels/
 screenshots/
 Data/
 key_reference.png
+block_pattern_model.keras
+training_history.png

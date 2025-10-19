@@ -1,4 +1,4 @@
-from PIL import Image, ImageFilter
+from PIL import Image
 import numpy as np
 import subprocess
 import cv2
@@ -94,6 +94,8 @@ def shapes(fullss):
     b2.save("screenshots/currentb2.png")
     b3.save("screenshots/currentb3.png")
 
+    return (b1, b2, b3)
+
 
 def get_adb_screenshot(adb_path="adb"):
     command = [adb_path, "exec-out", "screencap", "-p"]
@@ -122,8 +124,10 @@ def get_adb_screenshot(adb_path="adb"):
         return None
     image_rgb = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2RGB)
 
-    return image_rgb
+    return Image.fromarray(image_rgb)
 
 
-# board()
-# shapes()
+if __name__ == "__main__":
+    pass
+    # board()
+    # shapes()
